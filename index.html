@@ -1,0 +1,575 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Kutipara.com - Sports, Unity and Teamwork">
+    <meta name="theme-color" content="#080808">
+
+    <title>Kutipara.Com | Official Website</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="header" id="home">
+
+        <div class="container nav-container">
+
+            <a href="#home" class="logo">
+                KUTIPARA.<span>COM</span>
+            </a>
+
+            <input type="checkbox" id="menu-toggle">
+
+            <label for="menu-toggle" class="menu-icon"
+                   aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+            <nav class="navbar">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#management">Management</a>
+                <a href="#games">Games</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#videos">Videos</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <!-- ================= HERO BANNER ================= -->
+
+    <section class="hero">
+
+        <!-- GROUP PHOTO: images/group.jpeg -->
+
+        <img
+            src="images/group.jpeg"
+            alt="Kutipara Sports Group Photo"
+            class="hero-banner"
+        >
+
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+
+            <p class="welcome">WELCOME TO</p>
+
+            <h1>
+                KUTIPARA.<span>COM</span>
+            </h1>
+
+            <p class="hero-description">
+                Passion • Unity • Sportsmanship
+            </p>
+
+            <a href="#games" class="main-btn">
+                EXPLORE GAMES
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= KCL MANAGEMENT ================= -->
+
+    <section class="management-section" id="management">
+
+        <div class="container">
+
+            <h2 class="section-title">
+                KCL BOARD <span>MANAGEMENT</span>
+            </h2>
+
+            <div class="management-grid">
+
+
+                <!-- CARD 01: PRESIDENT -->
+
+                <button
+                    type="button"
+                    class="management-card"
+                    aria-pressed="false"
+                    onclick="
+                        this.classList.toggle('active');
+                        this.setAttribute(
+                            'aria-pressed',
+                            this.classList.contains('active')
+                        );
+                    "
+                >
+
+                    <!-- PRESIDENT IMAGE:
+                         images/president.jpeg
+                    -->
+
+                    <img
+                        src="images/anisbhai.jpeg"
+                        alt="KCL Board President"
+                        loading="lazy"
+                    >
+
+                    <div class="management-info">
+
+                        <span class="card-number">01</span>
+
+                        <h3>PRESIDENT</h3>
+
+                        <p>President of the KCL Board</p>
+
+                    </div>
+
+                </button>
+
+
+                <!-- CARD 02: MANAGEMENT -->
+
+                <button
+                    type="button"
+                    class="management-card"
+                    aria-pressed="false"
+                    onclick="
+                        this.classList.toggle('active');
+                        this.setAttribute(
+                            'aria-pressed',
+                            this.classList.contains('active')
+                        );
+                    "
+                >
+
+                    <!-- MANAGEMENT IMAGE:
+                         images/management.jpeg
+                    -->
+
+                    <img
+                        src="images/maidulbhai.jpeg"
+                        alt="KCL Board Management"
+                        loading="lazy"
+                    >
+
+                    <div class="management-info">
+
+                        <span class="card-number">02</span>
+
+                        <h3>MANAGEMENT</h3>
+
+                        <p>Management of KCL Board</p>
+
+                    </div>
+
+                </button>
+
+
+                <!-- CARD 03: ADVISOR -->
+
+                <button
+                    type="button"
+                    class="management-card"
+                    aria-pressed="false"
+                    onclick="
+                        this.classList.toggle('active');
+                        this.setAttribute(
+                            'aria-pressed',
+                            this.classList.contains('active')
+                        );
+                    "
+                >
+
+                    <!-- ADVISOR IMAGE:
+                         images/advisor.jpeg
+                    -->
+
+                    <img
+                        src="images/alomgir bhai.jpeg"
+                        alt="KCL Board Advisor"
+                        loading="lazy"
+                    >
+
+                    <div class="management-info">
+
+                        <span class="card-number">03</span>
+
+                        <h3>ADVISOR</h3>
+
+                        <p>Advisor of KCL Board</p>
+
+                    </div>
+
+                </button>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= ABOUT SECTION ================= -->
+
+    <section class="section about-section" id="about">
+
+        <div class="container">
+
+            <h2 class="section-title">
+                ABOUT <span>US</span>
+            </h2>
+
+            <div class="about-content">
+
+                <p>
+                    Welcome to Kutipara.com. We are a sports-loving
+                    community dedicated to promoting teamwork, unity,
+                    discipline and sportsmanship through different games
+                    and tournaments.
+                </p>
+
+                <p>
+                    Our goal is to bring people together through sports
+                    and create memorable moments for everyone.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= GAMES SECTION ================= -->
+
+    <section class="section games-section" id="games">
+
+        <div class="container">
+
+            <h2 class="section-title">
+                OUR <span>GAMES</span>
+            </h2>
+
+            <div class="games-grid">
+
+                <div class="game-card">
+
+                    <!-- CRICKET IMAGE: images/cricket.png -->
+
+                    <img
+                        src="images/cricket.jpeg"
+                        alt="Cricket Logo"
+                        loading="lazy"
+                    >
+
+                    <h3>CRICKET</h3>
+
+                    <p>Play Together, Win Together.</p>
+
+                </div>
+
+
+                <div class="game-card">
+
+                    <!-- FOOTBALL IMAGE: images/football.png -->
+
+                    <img
+                        src="images/football.jpeg"
+                        alt="Football Logo"
+                        loading="lazy"
+                    >
+
+                    <h3>FOOTBALL</h3>
+
+                    <p>One Team, One Dream.</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= UPCOMING GAMES ================= -->
+
+    <section class="section upcoming-section">
+
+        <div class="container">
+
+            <h2 class="section-title">
+                COMING <span>SOON</span>
+            </h2>
+
+            <div class="upcoming-grid">
+
+                <div class="upcoming-card">
+
+                    <img
+                        src="images/upcoming.jpeg"
+                        alt="Upcoming Tournament"
+                        loading="lazy"
+                    >
+
+                    <div class="upcoming-content">
+
+                        <h3>UPCOMING TOURNAMENT</h3>
+
+                        <p>
+                            Stay connected for upcoming sports events.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="upcoming-card">
+
+                    <img
+                        src="images/upcoming2.jpg"
+                        alt="Upcoming Sports Event"
+                        loading="lazy"
+                    >
+
+                    <div class="upcoming-content">
+
+                        <h3>NEW CHALLENGE</h3>
+
+                        <p>
+                            New games, new challenges and new memories.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= PHOTO GALLERY ================= -->
+
+    <section class="section gallery-section" id="gallery">
+
+        <div class="container">
+
+            <h2 class="section-title">
+                PREVIOUS MATCH <span>PHOTOS</span>
+            </h2>
+
+            <div class="gallery-grid">
+
+                <a href="images/tournament1.jpg"
+                   target="_blank" rel="noopener"
+                   class="photo-card">
+
+                    <img src="images/photo1.jpeg"
+                         alt="Match Photo 1" loading="lazy">
+
+                </a>
+
+                <a href="images/tournament2.jpg"
+                   target="_blank" rel="noopener"
+                   class="photo-card">
+
+                    <img src="images/photo2.jpeg"
+                         alt="Match Photo 2" loading="lazy">
+
+                </a>
+
+                <a href="images/tournament3.jpg"
+                   target="_blank" rel="noopener"
+                   class="photo-card">
+
+                    <img src="images/photo3.jpeg"
+                         alt="Match Photo 3" loading="lazy">
+
+                </a>
+
+                <a href="images/tournament4.jpg"
+                   target="_blank" rel="noopener"
+                   class="photo-card">
+
+                    <img src="images/photo4.jpeg"
+                         alt="Match Photo 4" loading="lazy">
+
+                </a>
+                
+                
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= VIDEO SECTION ================= -->
+
+    <section class="section videos-section" id="videos">
+
+        <div class="container">
+
+            <h2 class="section-title">
+                PREVIOUS MATCH <span>VIDEOS</span>
+            </h2>
+
+            <div class="videos-grid">
+
+                <div class="video-card">
+
+                    <video controls preload="metadata">
+
+                        <source
+                            src="images/vidio1.mp4"
+                        >
+
+                        Your browser does not support video.
+
+                    </video>
+
+                    <h3>Match Highlights 01</h3>
+
+                </div>
+
+
+                <div class="video-card">
+
+                    <video controls preload="metadata">
+
+                        <source
+                            src="images/video2.mp4"
+                        >
+
+                        Your browser does not support video.
+
+                    </video>
+
+                    <h3>Match Highlights 02</h3>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= NOTICE BOARD ================= -->
+
+    <section class="section notice-section">
+
+        <div class="container">
+
+            <h2 class="section-title">
+                NOTICE <span>BOARD</span>
+            </h2>
+
+            <div class="notice-box">
+
+                <h3>IMPORTANT NOTICE</h3>
+
+                <p>
+                    Stay connected with Kutipara Sports for the latest
+                    tournament updates, match schedules and announcements.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= CONTACT SECTION ================= -->
+
+    <section class="section contact-section" id="contact">
+
+        <div class="container">
+
+            <h2 class="section-title">
+                CONTACT <span>US</span>
+            </h2>
+
+            <div class="contact-box">
+
+                <p>
+                    <strong>Team:</strong>
+                    Kutipara Sports
+                </p>
+
+                <p>
+                    <strong>Location:</strong>
+                    Kutipara
+                </p>
+
+                <p>
+                    <strong>Facebook:</strong>
+
+                    <a href="https://www.facebook.com/share/19rPdr2PRz/" target="_blank" rel="noopener">
+                        Visit Our Facebook Page
+                    </a>
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <div class="container footer-container">
+
+            <p class="copyright">
+                © 2026 Kutipara.com. All Rights Reserved.
+            </p>
+
+            <!-- DEVELOPER IMAGE:
+                 images/sagor.jpeg
+            -->
+
+            <div class="developer-card">
+
+                <img
+                    src="images/sagor.jpeg"
+                    alt="Sagor - Website Developer"
+                    loading="lazy"
+                >
+
+                <div class="developer-info">
+
+                    <span>DEVELOPED BY</span>
+
+                    <h3>SAGOR</h3>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+</body>
+</html>
